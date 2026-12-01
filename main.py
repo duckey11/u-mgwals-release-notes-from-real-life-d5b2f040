@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "v0.0.1: gym membership auto-renewed for the 14th month; visits still 0, streak preserved."
+ENTRY = "v0.0.1: gym membership auto-renewed for the 14th month; visits still 0, streak unbroken."
 
 def main() -> int:
     os.makedirs("/output", exist_ok=True)
